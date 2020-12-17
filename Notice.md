@@ -1,0 +1,7 @@
+1. The binary packages are architecture-bound. Pick the binary which is compatible with your system.
+    1. **`armv6`** - Raspberry Pi Zero W and other such devices. The binaries for this architecture are currently unavailable so you can either contribute a build or simply install the daemon using the script.
+    2. **`armhf`** - Raspberry Pi 2, Raspberry Pi 3B, Raspberry Pi 3B+, Raspberry Pi 4B and other such devices. The binaries for this architecture are currently unavailable so you can either contribute a build or simply install the daemon using the script.
+    3. **`aarch64`** - Raspberry Pi 3B, Raspberry Pi 3B+, Raspberry Pi 4B and other such devices. The binaries for this architecture are currently available so you can either install using the release or script.
+    4. **`x86_64`** - Generic PCs and laptops. The binaries for this architecture are available so you can either install using the release or script.
+2. The script from the upstream consist of all the leading-edge changes so advanced users are recommended to use that over prepackaged binaries which are released periodically.
+3. I would be uploading the executable binaries very soon for the `armv6` and `armhf` architectures. (Make it happen sooner by forking the project and contributing)
