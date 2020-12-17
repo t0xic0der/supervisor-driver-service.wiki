@@ -1,6 +1,9 @@
 ## Note
 The x86_64 instruction set is considered when talking about Generic PC. Both the script and executable binary are supported in all kinds of GNU/Linux distributions, though running SuperVisor Driver Service as a system service is supported only on GNU/Linux distributions having systemd as their init process.
 
+## Consider installation using Docker Compose
+Should you have devices with system architectures like `386`, `armv6`, `armhf`, `ppc64le`, `s390x`.
+
 ## Executing as an application
 You may run SuperVisor Driver Service as an application on a Generic PC with either of the following two ways.
 
