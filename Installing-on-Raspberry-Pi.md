@@ -3,6 +3,9 @@ Raspberry Pi SBC comes with a variety of instruction sets - some of which are **
 
 Till then, Raspberry Pi users can make use of the script provided here.
 
+## Consider installation using Docker Compose
+Should you have devices with system architectures like `386`, `armv6`, `armhf`, `ppc64le`, `s390x`.
+
 ## Support
 The following devices were tested for support.
 1. Raspberry Pi Zero W
