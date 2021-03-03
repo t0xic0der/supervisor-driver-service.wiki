@@ -1,6 +1,6 @@
 ## In action
 
-![](pictures/drivanim.gif)
+![](https://raw.githubusercontent.com/t0xic0der/supervisor-driver-service/master/pictures/drivanim.gif)
 
 ## Usage
 
