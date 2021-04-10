@@ -26,6 +26,7 @@ Service](https://github.com/t0xic0der/supervisor-frontend-service/) and manage t
 - Intuitive endpoints for fetching preliminaries, statistics, logs and process listing for containers
 - Intuitive endpoints for fetching preliminaries and revision histories for images
 - Intuitive endpoints for fetching preliminaries for both networks and volumes
+- Passive monitoring ready using metric storage on an intrinsic Redis server
 - Relatively low overhead from the server during live stat (approx. 2MB over Python 3 runtime usage)
 - Live polling time period is left at client-side decision to stick to a simple client-server model
 - Monitoring station information is provided by the awesome **`psutil`** library
