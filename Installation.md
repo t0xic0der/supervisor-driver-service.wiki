@@ -7,7 +7,7 @@ docker run -d \
   -p 8888:8888 \
   -p 6969:6969 \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  t0xic0der/supervisor-driver-service:v1.2.0b-amd64
+  t0xic0der/supervisor-driver-service:v1.2.1b-amd64
 ```
 
 or the following command, if you are running an aarch64 distribution on Raspberry Pi 3 or 4.
@@ -19,7 +19,7 @@ docker run -d \
   -p 8888:8888 \
   -p 6969:6969 \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  t0xic0der/supervisor-driver-service:v1.2.0b-arm64
+  t0xic0der/supervisor-driver-service:v1.2.1b-arm64
 ```
 
 Then, run the following command to grab the credentials.
@@ -34,10 +34,10 @@ docker logs supervisor-driver-service
      ||   ||   ||---'|     \  / |`---.|   ||    
  `---'`---'|---'`---'`      `'  ``---'`---'`    
            |
- * Driver Service v1.2.0-beta
+ * Driver Service v1.2.1-beta
  * Passcode          : 1435738C7EFB8D9B
  * Sync URI          : http://:8888/
- * TermSocket URI    : http://:6969/
+ * TermSocket URI    : ws://:6969/
  * Monitor service   : Psutil v5.8.0
  * Container service : DockerPy v4.4.1
  * Datastore service : RedisPy v3.5.3
